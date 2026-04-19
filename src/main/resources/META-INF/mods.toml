@@ -1,0 +1,11 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="aibridge"
+version="1.0.0"
+displayName="AI Bridge"
+description='''
+Push server events to external AI system.
+'''
